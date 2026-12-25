@@ -1,0 +1,15 @@
+<AddIn name="DdsDarkTheme"
+       author="Custom"
+       description="Dark theme for Directum RX Development Studio">
+  <Manifest>
+    <Identity name="DdsDarkTheme" />
+    <Dependency addin="SharpDevelop" requirePreload="true" />
+    <Dependency addin="Sungero.DevelopmentStudio" requirePreload="true" />
+  </Manifest>
+  <Runtime>
+    <Import assembly="DdsDarkTheme.dll" />
+  </Runtime>
+  <Path name="/Workspace/Autostart">
+    <Class id="DdsDarkTheme.Start" class="DdsDarkTheme.DarkTreeCommand" />
+  </Path>
+</AddIn>
